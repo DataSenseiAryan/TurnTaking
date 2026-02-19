@@ -1,0 +1,28 @@
+# Core
+torch==2.9.0
+torchaudio==2.9.0
+numpy==2.3.4
+
+# FocalCodec encoder (installed from local repo)
+# pip install -e ../focalcodec
+huggingface_hub
+safetensors
+
+# Mamba2 SSM (requires CUDA)
+mamba_ssm
+causal-conv1d
+
+# Training
+datasets==4.4.1
+torchcodec==0.8.1
+scikit-learn==1.6.1
+wandb
+
+# ONNX export & inference (attention variant)
+onnx==1.19.1
+onnxruntime-gpu==1.23.2
+onnxscript==0.5.6
+
+# Prediction CLI
+librosa
+soundfile
